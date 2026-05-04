@@ -1,0 +1,3034 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <title>Danh sách bài nộp - PTCoding Online Judge</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta id="viewport" name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Favicons-->
+    <link rel="apple-touch-icon" sizes="57x57" href="/apple-touch-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="/apple-touch-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="/apple-touch-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="/apple-touch-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="/apple-touch-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="/apple-touch-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="/apple-touch-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="/apple-touch-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon-180x180.png">
+    <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="/android-chrome-192x192.png" sizes="192x192">
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="msapplication-TileColor" content="#231F20">
+    <meta name="msapplication-TileImage" content="/mstile-144x144.png">
+    <meta name="theme-color" content="#231F20">
+        <meta property="og:image" content="https://ptcoding.edu.vn/logo.png">
+    <meta property="og:site_name" content="PTCoding Online Judge">
+    <meta property="og:url"
+          content="https://oj.vnoi.info/submissions/">
+
+<link rel="stylesheet" href="/static/cache/css/output.6bd700aa5622.css" type="text/css">    <link rel="canonical"
+          href="https://oj.vnoi.info/submissions/">
+        <style>
+            td.sub-prop, col.sub-prop {
+                width: 22%
+            }
+
+            col.sub-info, td.sub-info {
+                width: 78%
+            }
+
+            #status, #language {
+                visibility: hidden;
+            }
+        </style>
+
+    <style>
+        .total {
+            text-align: center;
+            margin-bottom: 0.5em;
+        }
+
+        #status-graph {
+            padding: 1em 0em;
+        }
+
+        #status-graph canvas {
+            display: block;
+            margin: 0 auto;
+        }
+    </style>
+
+<script src="/static/cache/js/output.935d09381fd9.js"></script>    <script type="text/javascript">
+                window.dynamic_contest_id = null;
+                window.dynamic_user_id = null;
+                window.dynamic_problem_id = null;
+                window.show_problem = 1;
+        window.results_json = {"categories": [{"code": "AC", "name": "K\u1ebft qu\u1ea3 \u0111\u00fang (AC)", "count": 11144}, {"code": "WA", "name": "Wrong", "count": 6107}, {"code": "CE", "name": "L\u1ed7i d\u1ecbch (CE)", "count": 1030}, {"code": "TLE", "name": "Timeout", "count": 1636}, {"code": "ERR", "name": "Error", "count": 1294}], "total": 21211};
+    </script>
+
+<script src="/static/cache/js/output.a48f7f4c078b.js"></script>
+        <script type="text/javascript">
+            $(function () {
+                load_dynamic_update();
+            });
+        </script>
+        <script>
+            window.event_dispatcher = new WSEventDispatcher(
+                'wss://ptcoding.edu.vn/event/',
+                '/channels/',
+                1777320027153
+            );
+        </script>
+
+        <script>
+            window.user = {
+                email: 'giaphuc.toan@gmail.com',
+                id: '241',
+                name: 'phucvctvn'
+            };
+        </script>
+
+
+    <script>
+        function submmit_language(lang) {
+            if (lang != "vi" ) {
+                $("input[name=language]").val(lang)
+                $("#set_language").submit()
+            }
+        }
+    </script>
+    <noscript>
+        <style>
+            #content {
+                margin: 80px auto auto;
+            }
+
+            #navigation {
+                top: 27px;
+            }
+        </style>
+    </noscript>
+</head>
+<body data-theme="light">
+<svg width="0" height="0" style="display: block">
+    <defs>
+        <clipPath id="rating-clip"><circle cx="8" cy="8" r="7"/></clipPath>
+    </defs>
+</svg>
+<nav id="navigation" class="unselectable">
+    <div id="nav-container">
+        <a id="navicon" href="javascript:void(0)"><i class="fa fa-bars"></i></a>
+        <ul id="nav-list">
+                <li class="home-nav-element"><a href="/">    <img src="/static/icons/logo.svg" alt="PTCodingOJ" width="130" height="40"
+         onerror="this.src=&quot;/static/icons/logo.png&quot;; this.onerror=null" style="border: none; padding-top: 4px">
+</a></li>
+                <li class="home-nav-element"><span class="nav-divider"></span></li>
+                <li class="home-menu-item"><a href="/" class="nav-home">Trang chủ</a></li>
+                    <li>
+                        <a href="/problems/" class="nav-problems">
+                            Bài
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/submissions/" class="nav-submit active">
+                            Các bài nộp
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/users/" class="nav-user">
+                            Thành viên
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/organizations/" class="nav-orgs">
+                            Tổ chức
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/contests/" class="nav-contest">
+                            Các kỳ thi
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/about/" class="nav-about">
+                            Thông tin
+                                <div class="nav-expand">&gt;</div>
+                        </a>
+<ul>                    <li>
+                        <a href="/status/" class="nav-status">
+                            Máy chấm
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/custom_checkers/" class="nav-checkers">
+                            Custom Checkers
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/VNOI-Admin/OJ" class="nav-github">
+                            Github
+                        </a>
+                    </li>
+</ul>                    </li>
+        </ul>
+
+        <span id="user-links">
+            <a href=
+                    "/tickets/new?issue_url=https%3A//ptcoding.edu.vn/submissions/"
+            style="margin-right: 5px;">
+                <span title="Báo cáo vấn đề">
+                    <i class="fa fa-exclamation-triangle" style="color: yellow;"></i>
+                </span>
+            </a>
+            <a id="flag_vi" href="#" onclick="submmit_language('vi')" style="margin-right: 5px; margin-top: 4px;">
+                <img src="/static/icons/vi_flag.svg" alt="VI" height="24">
+            </a>
+            <a id="flag_en" href="#" onclick="submmit_language('en')" style="margin-right: 5px; margin-top: 4px;">
+                <img src="/static/icons/gb_flag.svg" alt="EN" height="24">
+            </a>
+                <ul>
+                    <li>
+                        <a href="/user">
+                            <span>
+                                <img src="https://www.gravatar.com/avatar/8833c2115638bfea9224891f9f4bd54d?d=identicon&amp;s=32" height="24" width="24"><span>Xin chào, <b>Đinh Gia Phúc</b>.</span>
+                            </span>
+                        </a>
+                        <ul style="width: 150px">
+                                <li><a href="/admin/">Quản trị</a></li>
+                            <li><a href="/edit/profile/">Chỉnh sửa hồ sơ</a></li>
+                                <li>
+                                    <form action="/accounts/logout/" method="POST">
+<input type='hidden' name='csrfmiddlewaretoken' value='qzNnePiC1FpdAChOQLHI1k5xLfxnWnpKUYQklZChWSmkq6BgpqQ0TKsAazcEurmT' />                                        <button type="submit">Đăng xuất</button>
+                                    </form>
+                                </li>
+                        </ul>
+                    </li>
+                </ul>
+        </span>
+    </div>
+    <div id="nav-shadow"></div>
+</nav>
+<div id="page-container">
+    <noscript>
+        <div id="noscript">Trang web này hoạt động tốt nhất khi JavaScript được cho phép.</div>
+    </noscript>
+    <br>
+    <main id="content">
+
+<div class="tabs">
+        <h2>Danh sách bài nộp</h2>
+    <ul>
+        <li class="tab active"><a href="/submissions/"><i class="tab-icon fa fa-list"></i> Tất cả</a></li>
+
+            <li class="tab"><a href="/submissions/user/phucvctvn/"><i class="tab-icon fa fa-user"></i> Bài nộp của tôi</a></li>
+
+            <li class="tab"><a href="/admin/judge/submission/"><i class="tab-icon fa fa-edit"></i> Quản trị</a></li>
+
+    </ul>
+</div>        <div id="content-body">        <div class="top-pagination-bar"><ul class="pagination">
+        <li class="disabled-page"><span>«</span></li>
+
+            <li class="active-page"><a href=".">1</a></li>
+            <li><a href="2">2</a></li>
+            <li><a href="3">3</a></li>
+            <li class="disabled-page"><span>...</span></li>
+
+        <li><a href="2">»</a></li>
+</ul></div>
+
+    <div id="common-content">
+        <div id="content-right" class="submission">
+            <div class="info-float">
+                <div class="sidebox">
+                    <h3>Lọc các bài nộp <i class="fa fa-search"></i></h3>
+                    <div class="sidebox-content">
+                        <form id="filter-form" name="form" action="." method="get">
+                            <div class="filter-form-group">
+                                <label for="status"><i>Trạng thái</i></label>
+                                <select id="status" name="status" multiple>
+                                        <option                                                 value="AC">Kết quả đúng (AC)</option>
+                                        <option                                                 value="WA">Kết quả sai (WA)</option>
+                                        <option                                                 value="TLE">Quá thời gian (TLE)</option>
+                                        <option                                                 value="MLE">Tràn bộ nhớ (MLE)</option>
+                                        <option                                                 value="OLE">Kết xuất dữ liệu ra quá nhiều (OLE)</option>
+                                        <option                                                 value="IR">Lỗi khi chạy chương trình (IR)</option>
+                                        <option                                                 value="RTE">Lỗi Runtime (RE)</option>
+                                        <option                                                 value="CE">Lỗi dịch (CE)</option>
+                                        <option                                                 value="IE">Lỗi Nội Bộ</option>
+                                        <option                                                 value="AB">Bị hủy bỏ</option>
+                                        <option                                                 value="QU">Đang chờ</option>
+                                        <option                                                 value="P">Đang xử lý</option>
+                                        <option                                                 value="G">Chấm điểm</option>
+                                        <option                                                 value="D">Đã Hoàn Thành</option>
+                                </select>
+                            </div>
+                            <div class="filter-form-group">
+                                <label for="language"><i>Ngôn ngữ</i></label>
+                                <select id="language" name="language" multiple>
+                                        <option                                                 value="C">C</option>
+                                        <option                                                 value="C11">C11</option>
+                                        <option                                                 value="CPP03">C++03</option>
+                                        <option                                                 value="CPP11">C++11</option>
+                                        <option                                                 value="CPP14">C++14</option>
+                                        <option                                                 value="CPP17">C++17</option>
+                                        <option                                                 value="CPP20">C++20</option>
+                                        <option                                                 value="JAVA">Java 19</option>
+                                        <option                                                 value="JAVA8">Java 8</option>
+                                        <option                                                 value="KOTLIN">Kotlin</option>
+                                        <option                                                 value="OUTPUT">Output Only</option>
+                                        <option                                                 value="PAS">Pascal</option>
+                                        <option                                                 value="PY2">Python 2</option>
+                                        <option                                                 value="PY3">Python 3</option>
+                                        <option                                                 value="PYPY">PyPy 2</option>
+                                        <option                                                 value="PYPY3">PyPy 3</option>
+                                        <option                                                 value="SCRATCH">Scratch</option>
+                                        <option                                                 value="TEXT">TEXT</option>
+                                </select>
+                            </div>
+                                <div class="filter-form-group">
+                                    <label for="organization"><i>Tổ chức</i></label>
+                                    <select id="organization" name="organization">
+                                        <option value="">Tất cả</option>
+                                        <option disabled="disabled">---</option>
+                                            <option                                                     value="3">01.TIN9</option>
+                                            <option                                                     value="4">02.TIN78</option>
+                                            <option                                                     value="5">03.TIN78</option>
+                                            <option                                                     value="6">04.TIN678</option>
+                                            <option                                                     value="7">05.LUYENDE9</option>
+                                            <option                                                     value="8">06.HSG9</option>
+                                            <option                                                     value="21">06.TIN678</option>
+                                            <option                                                     value="20">DỰ NGUỒN K42+K43</option>
+                                            <option                                                     value="9">KMV</option>
+                                            <option                                                     value="22">NDHK41</option>
+                                            <option                                                     value="23">NHLK43</option>
+                                            <option                                                     value="24">Nhom2tin9</option>
+                                            <option                                                     value="19">NVT_K42</option>
+                                            <option                                                     value="26">NVT_K42_2</option>
+                                            <option                                                     value="18">ROAD TO PTCD</option>
+                                            <option                                                     value="17">test-org</option>
+                                            <option                                                     value="10">THCS SÔNG THAO</option>
+                                            <option                                                     value="14">THCS THỌ SƠN</option>
+                                            <option                                                     value="15">THCS ĐỒNG LUẬN</option>
+                                            <option                                                     value="25">THI THỬ CHV 2026</option>
+                                            <option                                                     value="13">THI THỬ THCS FREE</option>
+                                    </select>
+                                </div>
+                            <div class="form-submit-group">
+                                <a id="go" onclick="form.submit()" class="button">Tìm</a>
+                            </div>
+                        </form>
+                    </div>
+                    <div id="statistics-table">
+                        <h3>Thống kê <i class="fa fa-pie-chart"></i></h3>
+                        <div class="sidebox-content">
+                            <div id="status-graph">
+                                <canvas width="230" height="170"></canvas>
+                            </div>
+                            <div class="total">
+                                Tổng: <span id="total-submission-count"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="content-left" class="submission">
+            <div class="ws-closed">
+                <a href="javascript:void(0)">Bạn đã bị ngắt kết nối. Tải lại trang để hiển thị thông tin cập nhật mới nhất.</a>
+            </div>
+
+            <div id="submissions-table">
+                    <div class="submission-row" id="21270">
+<div class="sub-result AC">
+    <div class="score">8 / 8</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/cau1_namdinh2425">Câu 1. Đồ chơi</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/TranQuangThanh26_VanLang" style="display: inline-block;">TranQuangThanh26_VanLang</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T17:11:10.965850+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 17:11" data-format="{time}">on 28, Tháng 4, 2026, 17:11</span></span>
+                <a href="/contest/tin901_l4buoi13"
+                   class="submission-contest">
+                    <i title="L4 BUỔI 13: ÔN CÂU 1" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21270">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21270">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21270, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/cau1_namdinh2425/test_data/diff?username=TranQuangThanh26_VanLang&highlight=21270">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21270/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.525415486s" class="time">
+                0,53s
+            </div>
+        <div class="memory">3,74 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21269">
+<div class="sub-result AC">
+    <div class="score">20 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ndhk41_matma">Mật mã</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn3" style="display: inline-block;">phucvctvn3</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T17:10:55.040769+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 17:10" data-format="{time}">on 28, Tháng 4, 2026, 17:10</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21269">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21269">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21269, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ndhk41_matma/test_data/diff?username=phucvctvn3&highlight=21269">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21269/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.005632948s" class="time">
+                0,01s
+            </div>
+        <div class="memory">3,84 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21268">
+<div class="sub-result AC">
+    <div class="score">20 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ndhk41_matma">Mật mã</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn3" style="display: inline-block;">phucvctvn3</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T17:10:49.822466+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 17:10" data-format="{time}">on 28, Tháng 4, 2026, 17:10</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21268">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21268">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21268, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ndhk41_matma/test_data/diff?username=phucvctvn3&highlight=21268">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21268/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.007764332s" class="time">
+                0,01s
+            </div>
+        <div class="memory">3,86 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21267">
+<div class="sub-result AC">
+    <div class="score">20 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ndhk41_matma">Mật mã</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn3" style="display: inline-block;">phucvctvn3</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T17:10:43.329124+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 17:10" data-format="{time}">on 28, Tháng 4, 2026, 17:10</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21267">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21267">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21267, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ndhk41_matma/test_data/diff?username=phucvctvn3&highlight=21267">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21267/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.006260794s" class="time">
+                0,01s
+            </div>
+        <div class="memory">3,83 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21266">
+<div class="sub-result AC">
+    <div class="score">20 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ndhk41_matma">Mật mã</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/VuDuy_VanLang" style="display: inline-block;">VuDuy_VanLang</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T15:48:41.649843+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 15:48" data-format="{time}">on 28, Tháng 4, 2026, 15:48</span></span>
+                <a href="/contest/ndhk41_bvn1"
+                   class="submission-contest">
+                    <i title="Bài Về Nhà 1" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21266">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21266">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21266, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ndhk41_matma/test_data/diff?username=VuDuy_VanLang&highlight=21266">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21266/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.005835319s" class="time">
+                0,01s
+            </div>
+        <div class="memory">3,82 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21265">
+<div class="sub-result WA">
+    <div class="score">10 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả sai (WA)" class="status">WA</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc12">số được bảo phủ</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenDucHieu13_VanLang" style="display: inline-block;">NguyenDucHieu13_VanLang</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T14:43:20.936562+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 14:43" data-format="{time}">on 28, Tháng 4, 2026, 14:43</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21265">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21265">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21265, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc12/test_data/diff?username=NguyenDucHieu13_VanLang&highlight=21265">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21265/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.003480966s" class="time">
+                0,00s
+            </div>
+        <div class="memory">3,74 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21264">
+<div class="sub-result CE">
+    <div class="score">---</div>
+
+    <div class="state">
+        <span title="Lỗi dịch (CE)" class="status">CE</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc12">số được bảo phủ</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenDucHieu13_VanLang" style="display: inline-block;">NguyenDucHieu13_VanLang</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T14:43:05.651783+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 14:43" data-format="{time}">on 28, Tháng 4, 2026, 14:43</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21264">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21264">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21264, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc12/test_data/diff?username=NguyenDucHieu13_VanLang&highlight=21264">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21264/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+        <div class="time">---</div>
+        <div class="memory">---</div>
+</div>                    </div>
+                    <div class="submission-row" id="21263">
+<div class="sub-result AC">
+    <div class="score">100 / 100</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/dhbb2026_k10_cau1">Dãy số (Câu 1 Khối 10)</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/TranAnhDuc11_THCSVuDue" style="display: inline-block;">TranAnhDuc11_THCSVuDue</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T14:41:24.299583+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 14:41" data-format="{time}">on 28, Tháng 4, 2026, 14:41</span></span>
+                <a href="/contest/dhbb_2026_k10"
+                   class="submission-contest">
+                    <i title="DHBB 2026 KHỐI 10+ KHỐI 11" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21263">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21263">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21263, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/dhbb2026_k10_cau1/test_data/diff?username=TranAnhDuc11_THCSVuDue&highlight=21263">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21263/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.095658193s" class="time">
+                0,10s
+            </div>
+        <div class="memory">24,31 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21262">
+<div class="sub-result AC">
+    <div class="score">20 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc11">lại là số lượng cặp hơi cơ bản</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenDucHieu13_VanLang" style="display: inline-block;">NguyenDucHieu13_VanLang</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T14:32:41.855755+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 14:32" data-format="{time}">on 28, Tháng 4, 2026, 14:32</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21262">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21262">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21262, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc11/test_data/diff?username=NguyenDucHieu13_VanLang&highlight=21262">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21262/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.00687584s" class="time">
+                0,01s
+            </div>
+        <div class="memory">3,74 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21261">
+<div class="sub-result AC">
+    <div class="score">20 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc10">số lượng cặp hơi cơ bản</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenDucHieu13_VanLang" style="display: inline-block;">NguyenDucHieu13_VanLang</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T14:31:50.749901+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 14:31" data-format="{time}">on 28, Tháng 4, 2026, 14:31</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21261">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21261">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21261, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc10/test_data/diff?username=NguyenDucHieu13_VanLang&highlight=21261">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21261/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.003990219s" class="time">
+                0,00s
+            </div>
+        <div class="memory">3,75 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21260">
+<div class="sub-result TLE">
+    <div class="score">0 / 20</div>
+
+    <div class="state">
+        <span title="Quá thời gian (TLE)" class="status">TLE</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc10">số lượng cặp hơi cơ bản</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenDucHieu13_VanLang" style="display: inline-block;">NguyenDucHieu13_VanLang</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T14:24:44.618664+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 14:24" data-format="{time}">on 28, Tháng 4, 2026, 14:24</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21260">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21260">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21260, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc10/test_data/diff?username=NguyenDucHieu13_VanLang&highlight=21260">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21260/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div class="time">---</div>
+        <div class="memory">3,66 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21259">
+<div class="sub-result TLE">
+    <div class="score">0 / 20</div>
+
+    <div class="state">
+        <span title="Quá thời gian (TLE)" class="status">TLE</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc10">số lượng cặp hơi cơ bản</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenDucHieu13_VanLang" style="display: inline-block;">NguyenDucHieu13_VanLang</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T14:24:34.175993+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 14:24" data-format="{time}">on 28, Tháng 4, 2026, 14:24</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21259">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21259">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21259, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc10/test_data/diff?username=NguyenDucHieu13_VanLang&highlight=21259">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21259/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div class="time">---</div>
+        <div class="memory">3,50 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21258">
+<div class="sub-result AC">
+    <div class="score">20 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc9">số lượng cặp cơ bản</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenDucHieu13_VanLang" style="display: inline-block;">NguyenDucHieu13_VanLang</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T14:16:36.113250+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 14:16" data-format="{time}">on 28, Tháng 4, 2026, 14:16</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21258">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21258">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21258, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc9/test_data/diff?username=NguyenDucHieu13_VanLang&highlight=21258">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21258/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.003672915s" class="time">
+                0,00s
+            </div>
+        <div class="memory">3,75 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21257">
+<div class="sub-result AC">
+    <div class="score">20 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ttthcs_cathinh">Cắt hình</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/VuQuangMinh_LyNamDe" style="display: inline-block;">VuQuangMinh_LyNamDe</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T14:11:02.885374+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 14:11" data-format="{time}">on 28, Tháng 4, 2026, 14:11</span></span>
+                <a href="/contest/ttthcs_contest3hn"
+                   class="submission-contest">
+                    <i title="Contest 3 - 2026" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21257">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21257">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21257, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ttthcs_cathinh/test_data/diff?username=VuQuangMinh_LyNamDe&highlight=21257">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21257/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.004484948s" class="time">
+                0,00s
+            </div>
+        <div class="memory">3,74 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21256">
+<div class="sub-result WA">
+    <div class="score">7 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả sai (WA)" class="status">WA</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc9">số lượng cặp cơ bản</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenDucHieu13_VanLang" style="display: inline-block;">NguyenDucHieu13_VanLang</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T14:06:41.786589+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 14:06" data-format="{time}">on 28, Tháng 4, 2026, 14:06</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21256">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21256">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21256, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc9/test_data/diff?username=NguyenDucHieu13_VanLang&highlight=21256">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21256/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.006359243s" class="time">
+                0,01s
+            </div>
+        <div class="memory">3,74 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21255">
+<div class="sub-result WA">
+    <div class="score">4 / 6</div>
+
+    <div class="state">
+        <span title="Kết quả sai (WA)" class="status">WA</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ts_namdinh2425_cau4">Bộ ba tốt</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenDangHai_VanLang" style="display: inline-block;">NguyenDangHai_VanLang</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T14:04:08.041387+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 14:04" data-format="{time}">on 28, Tháng 4, 2026, 14:04</span></span>
+                <a href="/contest/tin901_l5buoi18"
+                   class="submission-contest">
+                    <i title="L5 BUỔI 18: LUYỆN ĐỀ" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21255">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21255">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21255, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ts_namdinh2425_cau4/test_data/diff?username=NguyenDangHai_VanLang&highlight=21255">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21255/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.03465271s" class="time">
+                0,03s
+            </div>
+        <div class="memory">3,75 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21254">
+<div class="sub-result WA">
+    <div class="score">4 / 6</div>
+
+    <div class="state">
+        <span title="Kết quả sai (WA)" class="status">WA</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ts_namdinh2425_cau3">Dãy đẹp</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenDangHai_VanLang" style="display: inline-block;">NguyenDangHai_VanLang</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T14:03:20.148449+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 14:03" data-format="{time}">on 28, Tháng 4, 2026, 14:03</span></span>
+                <a href="/contest/tin901_l5buoi18"
+                   class="submission-contest">
+                    <i title="L5 BUỔI 18: LUYỆN ĐỀ" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21254">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21254">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21254, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ts_namdinh2425_cau3/test_data/diff?username=NguyenDangHai_VanLang&highlight=21254">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21254/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.007690854s" class="time">
+                0,01s
+            </div>
+        <div class="memory">4,52 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21253">
+<div class="sub-result AC">
+    <div class="score">20 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc7">biến đổi</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenDucHieu13_VanLang" style="display: inline-block;">NguyenDucHieu13_VanLang</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T13:42:48.959823+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 13:42" data-format="{time}">on 28, Tháng 4, 2026, 13:42</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21253">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21253">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21253, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc7/test_data/diff?username=NguyenDucHieu13_VanLang&highlight=21253">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21253/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.005883532s" class="time">
+                0,01s
+            </div>
+        <div class="memory">3,74 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21252">
+<div class="sub-result AC">
+    <div class="score">6 / 6</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ts_namdinh2425_cau3">Dãy đẹp</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn3" style="display: inline-block;">phucvctvn3</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T13:25:43.366353+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 13:25" data-format="{time}">on 28, Tháng 4, 2026, 13:25</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21252">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21252">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21252, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ts_namdinh2425_cau3/test_data/diff?username=phucvctvn3&highlight=21252">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21252/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.022153032s" class="time">
+                0,02s
+            </div>
+        <div class="memory">3,74 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21251">
+<div class="sub-result AC">
+    <div class="score">6 / 6</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ts_namdinh2425_cau3">Dãy đẹp</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn3" style="display: inline-block;">phucvctvn3</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T09:25:10.479436+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 9:25" data-format="{time}">on 28, Tháng 4, 2026, 9:25</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21251">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21251">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21251, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ts_namdinh2425_cau3/test_data/diff?username=phucvctvn3&highlight=21251">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21251/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.02418534s" class="time">
+                0,02s
+            </div>
+        <div class="memory">3,64 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21250">
+<div class="sub-result AC">
+    <div class="score">6 / 6</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ts_namdinh2425_cau3">Dãy đẹp</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn3" style="display: inline-block;">phucvctvn3</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T09:22:19.179055+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 9:22" data-format="{time}">on 28, Tháng 4, 2026, 9:22</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21250">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21250">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21250, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ts_namdinh2425_cau3/test_data/diff?username=phucvctvn3&highlight=21250">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21250/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.022409794s" class="time">
+                0,02s
+            </div>
+        <div class="memory">3,71 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21249">
+<div class="sub-result AC">
+    <div class="score">6 / 6</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ts_namdinh2425_cau3">Dãy đẹp</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn3" style="display: inline-block;">phucvctvn3</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T09:18:48.738975+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 9:18" data-format="{time}">on 28, Tháng 4, 2026, 9:18</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21249">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21249">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21249, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ts_namdinh2425_cau3/test_data/diff?username=phucvctvn3&highlight=21249">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21249/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.022524169s" class="time">
+                0,02s
+            </div>
+        <div class="memory">3,70 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21248">
+<div class="sub-result AC">
+    <div class="score">6 / 6</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ts_namdinh2425_cau3">Dãy đẹp</a>
+            </div>
+        <div>
+            <span class="rating rate-none admin"><a href="/user/admin" style="display: inline-block;">admin</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T09:18:24.053130+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 9:18" data-format="{time}">on 28, Tháng 4, 2026, 9:18</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21248">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21248">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21248, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ts_namdinh2425_cau3/test_data/diff?username=admin&highlight=21248">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21248/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.021838152s" class="time">
+                0,02s
+            </div>
+        <div class="memory">3,72 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21247">
+<div class="sub-result AC">
+    <div class="score">6 / 6</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ts_namdinh2425_cau3">Dãy đẹp</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn3" style="display: inline-block;">phucvctvn3</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T09:13:32.354709+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 9:13" data-format="{time}">on 28, Tháng 4, 2026, 9:13</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21247">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21247">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21247, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ts_namdinh2425_cau3/test_data/diff?username=phucvctvn3&highlight=21247">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21247/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.022182396s" class="time">
+                0,02s
+            </div>
+        <div class="memory">3,70 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21246">
+<div class="sub-result AC">
+    <div class="score">6 / 6</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ts_namdinh2425_cau3">Dãy đẹp</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn" style="display: inline-block;">phucvctvn</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T09:11:51.024071+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 9:11" data-format="{time}">on 28, Tháng 4, 2026, 9:11</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21246">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21246">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21246, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ts_namdinh2425_cau3/test_data/diff?username=phucvctvn&highlight=21246">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21246/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.022024434s" class="time">
+                0,02s
+            </div>
+        <div class="memory">3,70 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21245">
+<div class="sub-result AC">
+    <div class="score">6 / 6</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ts_namdinh2425_cau3">Dãy đẹp</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn" style="display: inline-block;">phucvctvn</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T09:10:38.992923+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 9:10" data-format="{time}">on 28, Tháng 4, 2026, 9:10</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21245">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21245">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21245, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ts_namdinh2425_cau3/test_data/diff?username=phucvctvn&highlight=21245">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21245/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.022840211s" class="time">
+                0,02s
+            </div>
+        <div class="memory">3,64 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21244">
+<div class="sub-result AC">
+    <div class="score">6 / 6</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ts_namdinh2425_cau3">Dãy đẹp</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn" style="display: inline-block;">phucvctvn</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T09:10:23.759779+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 9:10" data-format="{time}">on 28, Tháng 4, 2026, 9:10</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21244">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21244">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21244, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ts_namdinh2425_cau3/test_data/diff?username=phucvctvn&highlight=21244">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21244/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.022901727s" class="time">
+                0,02s
+            </div>
+        <div class="memory">3,70 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21243">
+<div class="sub-result AC">
+    <div class="score">6 / 6</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ts_namdinh2425_cau3">Dãy đẹp</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn" style="display: inline-block;">phucvctvn</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T09:07:57.110481+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 9:07" data-format="{time}">on 28, Tháng 4, 2026, 9:07</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21243">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21243">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21243, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ts_namdinh2425_cau3/test_data/diff?username=phucvctvn&highlight=21243">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21243/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.022419037s" class="time">
+                0,02s
+            </div>
+        <div class="memory">3,70 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21242">
+<div class="sub-result AC">
+    <div class="score">6 / 6</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ts_namdinh2425_cau3">Dãy đẹp</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn3" style="display: inline-block;">phucvctvn3</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T09:02:16.848127+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 9:02" data-format="{time}">on 28, Tháng 4, 2026, 9:02</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21242">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21242">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21242, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ts_namdinh2425_cau3/test_data/diff?username=phucvctvn3&highlight=21242">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21242/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.022343256s" class="time">
+                0,02s
+            </div>
+        <div class="memory">3,72 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21241">
+<div class="sub-result AC">
+    <div class="score">10 / 10</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/mang2chieu_l1099">L1099</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn" style="display: inline-block;">phucvctvn</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T09:01:04.705493+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 9:01" data-format="{time}">on 28, Tháng 4, 2026, 9:01</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21241">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21241">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21241, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/mang2chieu_l1099/test_data/diff?username=phucvctvn&highlight=21241">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21241/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.003850188s" class="time">
+                0,00s
+            </div>
+        <div class="memory">5,75 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21240">
+<div class="sub-result AC">
+    <div class="score">6 / 6</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ts_namdinh2425_cau3">Dãy đẹp</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn3" style="display: inline-block;">phucvctvn3</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T09:00:37.814125+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 9:00" data-format="{time}">on 28, Tháng 4, 2026, 9:00</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21240">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21240">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21240, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ts_namdinh2425_cau3/test_data/diff?username=phucvctvn3&highlight=21240">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21240/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.022261167s" class="time">
+                0,02s
+            </div>
+        <div class="memory">3,70 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21239">
+<div class="sub-result AC">
+    <div class="score">6 / 6</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/ts_namdinh2425_cau3">Dãy đẹp</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn3" style="display: inline-block;">phucvctvn3</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T08:59:46.732649+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 8:59" data-format="{time}">on 28, Tháng 4, 2026, 8:59</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21239">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21239">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21239, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/ts_namdinh2425_cau3/test_data/diff?username=phucvctvn3&highlight=21239">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21239/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.022268307s" class="time">
+                0,02s
+            </div>
+        <div class="memory">3,70 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21238">
+<div class="sub-result AC">
+    <div class="score">10 / 10</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/mang2chieu_l1099">L1099</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn3" style="display: inline-block;">phucvctvn3</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T08:01:11.822128+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 8:01" data-format="{time}">on 28, Tháng 4, 2026, 8:01</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21238">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21238">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21238, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/mang2chieu_l1099/test_data/diff?username=phucvctvn3&highlight=21238">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21238/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.003616498s" class="time">
+                0,00s
+            </div>
+        <div class="memory">5,55 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21237">
+<div class="sub-result AC">
+    <div class="score">10 / 10</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/mang2chieu_l1099">L1099</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn3" style="display: inline-block;">phucvctvn3</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T07:55:04.413227+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 7:55" data-format="{time}">on 28, Tháng 4, 2026, 7:55</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21237">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21237">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21237, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/mang2chieu_l1099/test_data/diff?username=phucvctvn3&highlight=21237">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21237/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.003790785s" class="time">
+                0,00s
+            </div>
+        <div class="memory">3,77 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21236">
+<div class="sub-result AC">
+    <div class="score">10 / 10</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/mang2chieu_l1099">L1099</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn3" style="display: inline-block;">phucvctvn3</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T07:52:28.172912+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 7:52" data-format="{time}">on 28, Tháng 4, 2026, 7:52</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21236">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21236">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21236, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/mang2chieu_l1099/test_data/diff?username=phucvctvn3&highlight=21236">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21236/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.003895364s" class="time">
+                0,00s
+            </div>
+        <div class="memory">3,71 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21235">
+<div class="sub-result AC">
+    <div class="score">10 / 10</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/mang2chieu_l1099">L1099</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/phucvctvn3" style="display: inline-block;">phucvctvn3</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T07:51:48.916561+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 7:51" data-format="{time}">on 28, Tháng 4, 2026, 7:51</span></span>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21235">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21235">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21235, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/mang2chieu_l1099/test_data/diff?username=phucvctvn3&highlight=21235">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21235/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.003805419s" class="time">
+                0,00s
+            </div>
+        <div class="memory">3,75 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21234">
+<div class="sub-result AC">
+    <div class="score">20 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc11">lại là số lượng cặp hơi cơ bản</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenHoangLong_K43IT" style="display: inline-block;">NguyenHoangLong_K43IT</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T07:03:46.434015+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 7:03" data-format="{time}">on 28, Tháng 4, 2026, 7:03</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21234">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21234">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21234, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc11/test_data/diff?username=NguyenHoangLong_K43IT&highlight=21234">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21234/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.00684794s" class="time">
+                0,01s
+            </div>
+        <div class="memory">3,74 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21233">
+<div class="sub-result AC">
+    <div class="score">20 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc10">số lượng cặp hơi cơ bản</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenHoangLong_K43IT" style="display: inline-block;">NguyenHoangLong_K43IT</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T07:03:10.696063+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 7:03" data-format="{time}">on 28, Tháng 4, 2026, 7:03</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21233">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21233">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21233, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc10/test_data/diff?username=NguyenHoangLong_K43IT&highlight=21233">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21233/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.005265201s" class="time">
+                0,01s
+            </div>
+        <div class="memory">3,70 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21232">
+<div class="sub-result AC">
+    <div class="score">20 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc12">số được bảo phủ</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenHoangLong_K43IT" style="display: inline-block;">NguyenHoangLong_K43IT</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T07:02:35.552606+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 7:02" data-format="{time}">on 28, Tháng 4, 2026, 7:02</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21232">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21232">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21232, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc12/test_data/diff?username=NguyenHoangLong_K43IT&highlight=21232">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21232/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.003685732s" class="time">
+                0,00s
+            </div>
+        <div class="memory">3,74 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21231">
+<div class="sub-result WA">
+    <div class="score">13 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả sai (WA)" class="status">WA</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc12">số được bảo phủ</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenHoangLong_K43IT" style="display: inline-block;">NguyenHoangLong_K43IT</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T07:00:41.894969+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 7:00" data-format="{time}">on 28, Tháng 4, 2026, 7:00</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21231">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21231">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21231, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc12/test_data/diff?username=NguyenHoangLong_K43IT&highlight=21231">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21231/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.003639353s" class="time">
+                0,00s
+            </div>
+        <div class="memory">3,74 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21230">
+<div class="sub-result AC">
+    <div class="score">20 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc13">đếm số hơi khó</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenHoangLong_K43IT" style="display: inline-block;">NguyenHoangLong_K43IT</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T06:59:44.092559+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 6:59" data-format="{time}">on 28, Tháng 4, 2026, 6:59</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21230">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21230">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21230, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc13/test_data/diff?username=NguyenHoangLong_K43IT&highlight=21230">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21230/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.006960962s" class="time">
+                0,01s
+            </div>
+        <div class="memory">3,70 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21229">
+<div class="sub-result AC">
+    <div class="score">20 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc14">đếm số khó</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenHoangLong_K43IT" style="display: inline-block;">NguyenHoangLong_K43IT</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T06:59:16.266398+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 6:59" data-format="{time}">on 28, Tháng 4, 2026, 6:59</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21229">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21229">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21229, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc14/test_data/diff?username=NguyenHoangLong_K43IT&highlight=21229">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21229/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.003699941s" class="time">
+                0,00s
+            </div>
+        <div class="memory">3,72 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21228">
+<div class="sub-result AC">
+    <div class="score">20 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc15">đếm số khá khó</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenHoangLong_K43IT" style="display: inline-block;">NguyenHoangLong_K43IT</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T06:58:52.484770+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 6:58" data-format="{time}">on 28, Tháng 4, 2026, 6:58</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21228">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21228">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21228, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc15/test_data/diff?username=NguyenHoangLong_K43IT&highlight=21228">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21228/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.003602921s" class="time">
+                0,00s
+            </div>
+        <div class="memory">3,74 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21227">
+<div class="sub-result AC">
+    <div class="score">20 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc16">đếm số siêu khó</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenHoangLong_K43IT" style="display: inline-block;">NguyenHoangLong_K43IT</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T06:58:24.242729+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 6:58" data-format="{time}">on 28, Tháng 4, 2026, 6:58</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21227">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21227">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21227, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc16/test_data/diff?username=NguyenHoangLong_K43IT&highlight=21227">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21227/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.003856916s" class="time">
+                0,00s
+            </div>
+        <div class="memory">3,74 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21226">
+<div class="sub-result AC">
+    <div class="score">20 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc8">biến đổi pro</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenHoangLong_K43IT" style="display: inline-block;">NguyenHoangLong_K43IT</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T06:57:53.928150+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 6:57" data-format="{time}">on 28, Tháng 4, 2026, 6:57</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21226">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21226">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21226, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc8/test_data/diff?username=NguyenHoangLong_K43IT&highlight=21226">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21226/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.005269764s" class="time">
+                0,01s
+            </div>
+        <div class="memory">3,70 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21225">
+<div class="sub-result WA">
+    <div class="score">0 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả sai (WA)" class="status">WA</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc8">biến đổi pro</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenHoangLong_K43IT" style="display: inline-block;">NguyenHoangLong_K43IT</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T06:57:03.746476+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 6:57" data-format="{time}">on 28, Tháng 4, 2026, 6:57</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21225">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21225">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21225, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc8/test_data/diff?username=NguyenHoangLong_K43IT&highlight=21225">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21225/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.004732615s" class="time">
+                0,00s
+            </div>
+        <div class="memory">3,70 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21224">
+<div class="sub-result WA">
+    <div class="score">0 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả sai (WA)" class="status">WA</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc8">biến đổi pro</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenHoangLong_K43IT" style="display: inline-block;">NguyenHoangLong_K43IT</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T06:55:56.466964+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 6:55" data-format="{time}">on 28, Tháng 4, 2026, 6:55</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21224">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21224">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21224, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc8/test_data/diff?username=NguyenHoangLong_K43IT&highlight=21224">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21224/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.004122912s" class="time">
+                0,00s
+            </div>
+        <div class="memory">3,70 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21223">
+<div class="sub-result AC">
+    <div class="score">20 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc9">số lượng cặp cơ bản</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenHoangLong_K43IT" style="display: inline-block;">NguyenHoangLong_K43IT</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T06:41:58.028721+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 6:41" data-format="{time}">on 28, Tháng 4, 2026, 6:41</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21223">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21223">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21223, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc9/test_data/diff?username=NguyenHoangLong_K43IT&highlight=21223">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21223/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.003793246s" class="time">
+                0,00s
+            </div>
+        <div class="memory">3,76 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21222">
+<div class="sub-result AC">
+    <div class="score">20 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả đúng (AC)" class="status">AC</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc7">biến đổi</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenHoangLong_K43IT" style="display: inline-block;">NguyenHoangLong_K43IT</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T06:40:32.336154+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 6:40" data-format="{time}">on 28, Tháng 4, 2026, 6:40</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21222">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21222">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21222, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc7/test_data/diff?username=NguyenHoangLong_K43IT&highlight=21222">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21222/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.003936338s" class="time">
+                0,00s
+            </div>
+        <div class="memory">3,75 MB</div>
+</div>                    </div>
+                    <div class="submission-row" id="21221">
+<div class="sub-result WA">
+    <div class="score">0 / 20</div>
+
+    <div class="state">
+        <span title="Kết quả sai (WA)" class="status">WA</span> |
+        <span class="language">C++20</span>
+    </div>
+</div>
+<div class="sub-main">
+    <div class="sub-info">
+            <div class="name">
+                <a href="/problem/nhlk43_sohoc7">biến đổi</a>
+            </div>
+        <div>
+            <span class="rating rate-none user"><a href="/user/NguyenHoangLong_K43IT" style="display: inline-block;">NguyenHoangLong_K43IT</a></span>
+            <br class="xs-br">
+            <span class="time"><span data-iso="2026-04-28T06:40:16.328127+00:00" class="time-with-rel" title="28, Tháng 4, 2026, 6:40" data-format="{time}">on 28, Tháng 4, 2026, 6:40</span></span>
+                <a href="/contest/nhlk43_buoi9"
+                   class="submission-contest">
+                    <i title="số học (buổi 9)" class="fa fa-dot-circle-o"></i>
+                </a>
+        </div>
+    </div>
+
+
+        <div class="sub-prop"><div>
+            <a href="/submission/21221">
+                <i class="fa fa-eye fa-fw"></i><span class="label">xem</span>
+            </a> ·
+                <a href="/src/21221">
+                    <i class="fa fa-file-code-o fa-fw"></i><span class="label">mã nguồn</span>
+                </a>
+ ·
+                    <a href="#" onclick="rejudge_submission(21221, event);return false">
+                        <i class="fa fa-refresh fa-fw"></i><span class="label">chấm lại</span>
+                    </a>
+ ·
+                    <a href="/problem/nhlk43_sohoc7/test_data/diff?username=NguyenHoangLong_K43IT&highlight=21221">
+                        <i class="fa fa-files-o fa-fw"></i><span class="label">diff</span>
+                    </a>
+ ·
+                    <a href="/admin/judge/submission/21221/change/">
+                        <i class="fa fa-cog fa-fw"></i><span class="label">quản trị</span>
+                    </a>
+        </div></div>
+</div>
+
+
+<div class="sub-usage">
+            <div title="0.006498765s" class="time">
+                0,01s
+            </div>
+        <div class="memory">3,76 MB</div>
+</div>                    </div>
+            </div>
+        </div>
+    </div>
+        <div class="bottom-pagination-bar"><ul class="pagination">
+        <li class="disabled-page"><span>«</span></li>
+
+            <li class="active-page"><a href=".">1</a></li>
+            <li><a href="2">2</a></li>
+            <li><a href="3">3</a></li>
+            <li class="disabled-page"><span>...</span></li>
+
+        <li><a href="2">»</a></li>
+</ul></div>
+</div>
+    </main>
+
+
+
+    <footer>
+        <span id="footer-content">
+            <br>
+            dựa trên nền tảng <a style="color: #808080" href="https://dmoj.ca"><b>DMOJ</b></a> |
+            theo dõi VNOI trên <a style="color: #808080" href="https://github.com/VNOI-Admin/OJ"><b>Github</b></a> và <a style="color: #808080" href="https://www.facebook.com/vnoi.wiki"><b>Facebook</b></a>
+            <form id="set_language" action="/i18n/setlang/" method="post" style="display: inline">
+<input type='hidden' name='csrfmiddlewaretoken' value='qzNnePiC1FpdAChOQLHI1k5xLfxnWnpKUYQklZChWSmkq6BgpqQ0TKsAazcEurmT' />            <input name="next" type="hidden" value="/submissions/">
+            <input name="language" type="hidden" value="vi">
+          </form>
+        </span>
+    </footer>
+</div>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9f383265cf3fa8ba',t:'MTc3NzQwMTY0MQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
