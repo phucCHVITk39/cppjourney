@@ -3,9 +3,11 @@ import { EmptyState, MetricGrid, Panel, ProgressBar, RowItem, Section, colors } 
 import { getParentMetrics, problemForSubmission, submissionsNeedingReview } from "../../shared/data";
 import { useDatabase } from "../../shared/store/databaseStore";
 import { formatDateTime } from "../../shared/utils/format";
+import { useSettings } from "../../shared/store/settingsStore";
 
 export function ParentDashboardScreen() {
   const { data } = useDatabase();
+  const { t } = useSettings();
   const child = data.students[0];
   const childSubmissions = child ? data.user_submission.filter((item) => item.student_id === child.student_id) : [];
   const accepted = childSubmissions.filter((item) => item.status === "Accepted").length;
@@ -14,7 +16,7 @@ export function ParentDashboardScreen() {
   return (
     <>
       <MetricGrid metrics={getParentMetrics(data)} />
-      <Section title="Selected child">
+      <Section title={t("selected_child")}>
         {child ? (
           <Panel>
             <Text style={{ color: colors.ink, fontSize: 18, fontWeight: "900" }}>{child.full_name}</Text>
@@ -22,11 +24,11 @@ export function ParentDashboardScreen() {
             <ProgressBar value={progress} tone={progress > 70 ? "green" : "amber"} />
           </Panel>
         ) : (
-          <EmptyState title="No students" body="Bảng students chưa có dữ liệu." />
+          <EmptyState title={t("no_students")} body={t("no_students")} />
         )}
       </Section>
-      <Section title="Current lessons">
-        {data.lessons.length === 0 ? <EmptyState title="No lessons" body="Bảng lessons chưa có dữ liệu." /> : null}
+      <Section title={t("current_lessons")}>
+        {data.lessons.length === 0 ? <EmptyState title={t("no_lessons")} body={t("no_lessons")} /> : null}
         {data.lessons.map((lesson) => (
           <RowItem
             key={lesson.lesson_id}
@@ -38,8 +40,8 @@ export function ParentDashboardScreen() {
           />
         ))}
       </Section>
-      <Section title="Recent submissions">
-        {childSubmissions.length === 0 ? <EmptyState title="No submissions" body="Không có user_submission cho học sinh hiện tại." /> : null}
+      <Section title={t("recent_submissions") }>
+        {childSubmissions.length === 0 ? <EmptyState title={t("no_submissions")} body={t("no_submissions")} /> : null}
         {childSubmissions.map((submission) => {
           const problem = problemForSubmission(data, submission);
           return (
@@ -54,8 +56,8 @@ export function ParentDashboardScreen() {
           );
         })}
       </Section>
-      <Section title="Needs review" action="user_submission">
-        {submissionsNeedingReview(data).length === 0 ? <EmptyState title="No review items" body="Không có user_submission cần xem lại." /> : null}
+      <Section title={t("needs_review")} action={"user_submission"}>
+        {submissionsNeedingReview(data).length === 0 ? <EmptyState title={t("no_review_items")} body={t("no_review_items")} /> : null}
         {submissionsNeedingReview(data).slice(0, 1).map((submission) => (
           <RowItem
             key={submission.id}

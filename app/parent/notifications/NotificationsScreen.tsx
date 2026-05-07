@@ -1,16 +1,18 @@
 import { EmptyState, RowItem, Section } from "../../shared/components/ui";
 import { useDatabase } from "../../shared/store/databaseStore";
+import { useSettings } from "../../shared/store/settingsStore";
 
 export function ParentNotificationsScreen() {
   const { data } = useDatabase();
+  const { t } = useSettings();
 
   return (
     <>
-      <Section title="Notifications">
-        <EmptyState title="No notifications table" body="Schema trong database hiện không có bảng notifications. Không có dữ liệu thông báo để hiển thị." />
+      <Section title={t("notifications")}>
+        <EmptyState title={t("no_notifications_table")} body={t("no_notifications_table")} />
       </Section>
-      <Section title="Your profile source" action="profiles">
-        {data.profiles.length === 0 ? <EmptyState title="No profiles" body="Bảng profiles chưa có dữ liệu." /> : null}
+      <Section title={t("your_profile_source")} action={"profiles"}>
+        {data.profiles.length === 0 ? <EmptyState title={t("no_profiles")} body={t("no_profiles")} /> : null}
         {data.profiles.filter((profile) => profile.role === "parent").map((profile) => {
           const member = data.member_organizations.find((item) => item.profile_id === profile.id);
           return (

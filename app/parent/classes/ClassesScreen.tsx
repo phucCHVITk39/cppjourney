@@ -3,14 +3,16 @@ import { EmptyState } from "../../shared/components/ui";
 import { tagsForProblem } from "../../shared/data";
 import { useDatabase } from "../../shared/store/databaseStore";
 import { formatDateTime } from "../../shared/utils/format";
+import { useSettings } from "../../shared/store/settingsStore";
 
 export function ParentClassesScreen() {
   const { data } = useDatabase();
+  const { t } = useSettings();
 
   return (
     <>
-      <Section title="Classes and lessons">
-        {data.lessons.length === 0 ? <EmptyState title="No lessons" body="Bảng lessons chưa có dữ liệu." /> : null}
+      <Section title={t("classes_and_lessons")}>
+        {data.lessons.length === 0 ? <EmptyState title={t("no_lessons")} body={t("no_lessons")} /> : null}
         {data.lessons.map((lesson) => (
           <RowItem
             key={lesson.lesson_id}
@@ -22,8 +24,8 @@ export function ParentClassesScreen() {
           />
         ))}
       </Section>
-      <Section title="Lesson problems">
-        {data.problems.length === 0 ? <EmptyState title="No problems" body="Bảng problems chưa có dữ liệu." /> : null}
+      <Section title={t("lessonProblems")}>
+        {data.problems.length === 0 ? <EmptyState title={t("no_problems")} body={t("no_problems")} /> : null}
         {data.problems.map((problem) => (
           <RowItem
             key={problem.problem_id}
@@ -35,8 +37,8 @@ export function ParentClassesScreen() {
           />
         ))}
       </Section>
-      <Section title="Child submissions">
-        {data.user_submission.length === 0 ? <EmptyState title="No submissions" body="Bảng user_submission chưa có dữ liệu." /> : null}
+      <Section title={t("child_submissions")}>
+        {data.user_submission.length === 0 ? <EmptyState title={t("no_submissions")} body={t("no_submissions")} /> : null}
         {data.user_submission.map((submission) => (
           <RowItem
             key={submission.id}

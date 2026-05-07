@@ -3,9 +3,11 @@ import { Badge, EmptyState, MetricGrid, Panel, ProgressBar, RowItem, Section, co
 import { getAdminMetrics, submissionsNeedingReview } from "../../shared/data";
 import { useDatabase } from "../../shared/store/databaseStore";
 import { formatDateTime, percent } from "../../shared/utils/format";
+import { useSettings } from "../../shared/store/settingsStore";
 
 export function AdminDashboardScreen() {
   const { data, error } = useDatabase();
+  const { t } = useSettings();
   const submissions = data.user_submission;
   const accepted = submissions.filter((item) => item.status === "Accepted").length;
   const completion = (accepted / Math.max(submissions.length, 1)) * 100;
@@ -14,27 +16,27 @@ export function AdminDashboardScreen() {
 
   return (
     <>
-      {error ? <EmptyState title="Database error" body={error} /> : null}
+      {error ? <EmptyState title={t("database_error")} body={error} /> : null}
       <MetricGrid metrics={getAdminMetrics(data)} />
-      <Section title="Organization and DMOJ" action="organizations / dmojs">
+      <Section title={t("organization_and_dmoj")} action={"organizations / dmojs"}>
         {org && dmoj ? (
           <Panel>
             <Text style={{ color: colors.ink, fontSize: 17, fontWeight: "900" }}>{org.org_name}</Text>
             <Text style={{ color: colors.muted, fontSize: 13 }}>{dmoj.dmoj_url}</Text>
             <Badge label={`dmoj_user_name: ${dmoj.dmoj_user_name}`} tone="blue" />
           </Panel>
-        ) : (
-          <EmptyState title="No organization rows" body="Không có dữ liệu trong organizations hoặc dmojs." />
+          ) : (
+          <EmptyState title={t("no_organization_rows")} body={t("no_organization_rows")} />
         )}
       </Section>
-      <Section title="Submission health" action={percent(completion)}>
+      <Section title={t("submission_health")} action={percent(completion)}>
         <Panel>
           <ProgressBar value={completion} tone={completion > 70 ? "green" : "amber"} />
           <Text style={{ color: colors.muted, fontSize: 13 }}>{accepted} accepted from {submissions.length} latest submissions.</Text>
         </Panel>
       </Section>
-      <Section title="Upcoming lessons">
-        {data.lessons.length === 0 ? <EmptyState title="No lessons" body="Bảng lessons chưa có dữ liệu." /> : null}
+      <Section title={t("upcoming_lessons")}>
+        {data.lessons.length === 0 ? <EmptyState title={t("no_lessons")} body={t("no_lessons")} /> : null}
         {data.lessons.map((lesson) => (
           <RowItem
             key={lesson.lesson_id}
@@ -46,8 +48,8 @@ export function AdminDashboardScreen() {
           />
         ))}
       </Section>
-      <Section title="Submissions needing review" action="user_submission">
-        {submissionsNeedingReview(data).length === 0 ? <EmptyState title="No review items" body="Không có user_submission cần xem lại." /> : null}
+      <Section title={t("submissions_needing_review")} action={"user_submission"}>
+        {submissionsNeedingReview(data).length === 0 ? <EmptyState title={t("no_review_items")} body={t("no_review_items")} /> : null}
         {submissionsNeedingReview(data).map((submission) => (
           <RowItem
             key={submission.id}

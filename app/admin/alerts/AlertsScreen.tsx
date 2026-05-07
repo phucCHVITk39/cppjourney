@@ -2,17 +2,19 @@ import { EmptyState, RowItem, Section } from "../../shared/components/ui";
 import { submissionsNeedingReview } from "../../shared/data";
 import { useDatabase } from "../../shared/store/databaseStore";
 import { formatDateTime } from "../../shared/utils/format";
+import { useSettings } from "../../shared/store/settingsStore";
 
 export function AdminAlertsScreen() {
   const { data } = useDatabase();
+  const { t } = useSettings();
   const reviewItems = submissionsNeedingReview(data);
 
   return (
     <>
-      <Section title="Alerts">
-        <EmptyState title="No alerts table" body="Schema trong database hiện không có bảng alerts. Các dòng bên dưới là trạng thái suy ra từ user_submission." />
+      <Section title={t("alerts")}>
+        <EmptyState title={t("no_alerts_table")} body={t("no_alerts_table")} />
       </Section>
-      <Section title="Derived from user_submission">
+      <Section title={t("derived_from_user_submission")}>
         {reviewItems.map((submission) => (
           <RowItem
             key={submission.id}

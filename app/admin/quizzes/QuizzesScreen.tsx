@@ -1,16 +1,18 @@
 import { EmptyState, RowItem, Section } from "../../shared/components/ui";
 import { useDatabase } from "../../shared/store/databaseStore";
+import { useSettings } from "../../shared/store/settingsStore";
 
 export function AdminQuizzesScreen() {
   const { data } = useDatabase();
+  const { t } = useSettings();
 
   return (
     <>
-      <Section title="Quizzes">
-        <EmptyState title="No quizzes table" body="Schema trong database hiện không có bảng quizzes. Màn hình này không tạo dữ liệu giả." />
+      <Section title={t("quizzes")}>
+        <EmptyState title={t("no_quizzes_table")} body={t("no_quizzes_table_body")} />
       </Section>
-      <Section title="Usable question source" action="lesson_problem">
-        {data.lesson_problem.length === 0 ? <EmptyState title="No lesson_problem rows" body="Bảng lesson_problem chưa có dữ liệu." /> : null}
+      <Section title={t("problem_picker")} action={"lesson_problem"}>
+        {data.lesson_problem.length === 0 ? <EmptyState title={t("no_lesson_problem_rows")} body={t("no_lesson_problem_rows")} /> : null}
         {data.lesson_problem.map((item) => {
           const lesson = data.lessons.find((row) => row.lesson_id === item.lesson_id);
           const problem = data.problems.find((row) => row.problem_id === item.problem_id);

@@ -1,17 +1,19 @@
 import { EmptyState, RowItem, Section } from "../../shared/components/ui";
 import { submissionsNeedingReview } from "../../shared/data";
 import { useDatabase } from "../../shared/store/databaseStore";
+import { useSettings } from "../../shared/store/settingsStore";
 
 export function ParentAlertsScreen() {
   const { data } = useDatabase();
+  const { t } = useSettings();
 
   return (
     <>
-      <Section title="Alerts">
-        <EmptyState title="No alerts table" body="Schema trong database hiện không có bảng alerts. Các mục cần chú ý được suy ra từ user_submission." />
+      <Section title={t("alerts")}>
+        <EmptyState title={t("no_alerts_table")} body={t("no_alerts_table")} />
       </Section>
-      <Section title="Needs review" action="user_submission">
-        {submissionsNeedingReview(data).length === 0 ? <EmptyState title="No review items" body="Không có user_submission cần xem lại." /> : null}
+      <Section title={t("needs_review")} action={"user_submission"}>
+        {submissionsNeedingReview(data).length === 0 ? <EmptyState title={t("no_review_items")} body={t("no_review_items")} /> : null}
         {submissionsNeedingReview(data).map((submission) => (
           <RowItem
             key={submission.id}
